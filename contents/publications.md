@@ -12,7 +12,7 @@
 
 - Lu Yu. Existence and structure of Nash equilibria for supermodular games. _Order_, pp.1-12. [[Lien]](https://link.springer.com/article/10.1007/s11083-024-09686-6)
 
-- Lu Yu. Notions of relative interior for compact convex sets. _Journal of Convex Analysis_. [[Paper](../static/interior.pdf)
+- Lu Yu. Notions of relative interior for compact convex sets. _Journal of Convex Analysis_. [[Paper]](../static/interior.pdf)
 
 - Lu Yu. The degree sequence of the preferential attachment model. _Discrete Applied Mathematics_. [[Paper]](../static/sequence.pdf)
 
